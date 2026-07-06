@@ -1,0 +1,28 @@
+name: SimplePlayerProfileInfo
+version: '1.0.0'
+main: com.simpleplayerprofileinfo.SimplePlayerProfileInfoPlugin
+api-version: '26.1.2'
+author: ChatGPT, mikokiechan
+description: Shows configurable PlaceholderAPI-based profile information about a target player.
+softdepend:
+  - PlaceholderAPI
+commands:
+  profile:
+    description: Shows information about the player you are looking at or a named player.
+    usage: /profile [playername]
+    aliases:
+      - playerprofile
+      - pprofile
+  simpleplayerprofileinfo:
+    description: Reloads the SimplePlayerProfileInfo configuration.
+    usage: /SimplePlayerProfileInfo reload
+    aliases:
+      - SimplePlayerProfileInfo
+permissions:
+  SimplePlayerProfileInfo.use:
+    description: Allows using /profile.
+    default: true
+
+  SimplePlayerProfileInfo.reload:
+    description: Allows using /SimplePlayerProfileInfo reload.
+    default: op

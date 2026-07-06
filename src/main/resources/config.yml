@@ -1,0 +1,60 @@
+# SimplePlayerProfileInfo configuration
+#
+# You can add as many lines as you want under info-lines.
+# PlaceholderAPI placeholders are supported, for example: %player_name%, %player_level%, %vault_eco_balance%.
+# Important: for offline players, some PlaceholderAPI placeholders only work if that expansion supports OfflinePlayer.
+
+look:
+  # Maximum distance used by /profile when no player name is typed.
+  max-distance: 20
+
+  # false = the player must be visible and not behind blocks.
+  # true = the command can target players through blocks.
+  through-blocks: false
+
+settings:
+  # Used by the built-in %target_first_played% and %target_last_seen% placeholders.
+  date-format: "yyyy-MM-dd HH:mm:ss"
+
+  # Text used by built-in placeholders when the target is offline and the value only exists for online players.
+  unavailable-value: "N/A"
+
+messages:
+  prefix: "&8[&bSimplePlayerProfileInfo&8] "
+  only-players: "&cOnly players can use this command."
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: &e/profile [playername]"
+  plugin-command-usage: "&cUsage: &e/SimplePlayerProfileInfo reload"
+  must-look-or-type: "&cYou must be looking at a player or type &e/profile <playername>&c."
+  player-not-found: "&cPlayer not found."
+  reload-success: "&aConfiguration reloaded successfully."
+
+# These lines are shown to the command sender.
+#
+# PlaceholderAPI placeholders use the TARGET player as the context.
+# Example: %player_name% will be the target player's name, not the sender's name.
+#
+# Built-in placeholders included by this plugin:
+# %target_name%
+# %target_uuid%
+# %target_online%
+# %target_first_played%
+# %target_last_seen%
+# %target_level%            online only
+# %target_world%            online only
+# %target_health%           online only
+# %target_ping%             online only
+# %target_gamemode%         online only
+#
+# Aliases based on your example:
+# %player-name%  -> same as %target_name%
+# %player-level% -> same as %target_level%
+info-lines:
+  - "&7&m-----------------------------"
+  - "&ePlayer Username: &f%player_name%"
+  - "&ePlayer Level: &f%player-level%"
+  - "&eUUID: &f%target_uuid%"
+  - "&eStatus: &f%target_online%"
+  - "&eFirst Joined: &f%target_first_played%"
+  - "&eLast Seen: &f%target_last_seen%"
+  - "&7&m-----------------------------"
