@@ -39,7 +39,7 @@ Whether you want to create a simple player profile or display detailed server st
 
 > **Chat Output**
 
-<img width="664" height="143" alt="image" src="https://github.com/user-attachments/assets/4eea1443-ee8b-48ca-8f85-b174198c743f" />
+<img width="664" height="143" alt="Screenshot 2026-07-06 160034" src="https://github.com/user-attachments/assets/349e2f3c-108e-4af1-aaf8-944fe81c2599" />
 
 *(Example only. The displayed information depends entirely on your configuration.)*
 
